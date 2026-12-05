@@ -1,5 +1,7 @@
 # Gerador de Sites
 
+> **Aplicação online:** [https://mvneves-dev.github.io/crie-seu-site/](https://mvneves-dev.github.io/crie-seu-site/)
+
 Crie uma página comercial editável a partir de um briefing, visualize o resultado e exporte um arquivo HTML pronto para hospedar.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
